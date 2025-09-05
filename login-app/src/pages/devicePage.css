@@ -1,0 +1,154 @@
+/* Layout */
+.device-page {
+  display: flex;
+  height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+  background: #f9fafb;
+}
+
+/* Sidebar */
+.device-sidebar {
+  width: 250px;
+  background: #1f2937;
+  color: #fff;
+  padding: 1.5rem;
+}
+
+.sidebar-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.device-item {
+  padding: 0.6rem;
+  margin-bottom: 0.5rem;
+  background: #374151;
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.device-item.active {
+  background: #035974;
+}
+
+.device-item:hover {
+  background: #4b5563;
+}
+
+.status-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.online {
+  background: #22c55e;
+}
+
+.offline {
+  background: #ef4444;
+}
+
+/* Device Details */
+.device-details {
+  flex: 1;
+  padding: 2rem;
+  overflow-y: auto;
+}
+
+.device-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+}
+
+/* Cards Grid */
+.details-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1.2rem;
+}
+
+.card {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.card h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.status-active {
+  color: #22c55e;
+  font-weight: bold;
+}
+
+.status-inactive {
+  color: #ef4444;
+  font-weight: bold;
+}
+
+/* Battery Bar */
+.battery-bar {
+  background: #e5e7eb;
+  height: 10px;
+  border-radius: 6px;
+  margin: 0.5rem 0;
+  overflow: hidden;
+}
+
+.battery-fill {
+  background: #16a34a;
+  height: 100%;
+  transition: width 0.3s ease;
+}
+
+/* Actions */
+.actions {
+  margin-top: 2rem;
+  display: flex;
+  gap: 1rem;
+}
+
+.btn {
+  padding: 0.7rem 1.2rem;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  transition: background 0.3s ease;
+  color: #fff;
+}
+
+.btn-green {
+  background:#035974;
+}
+
+.btn-green:hover {
+  background: #15803d;
+}
+
+.btn-blue {
+  background: #035974;
+}
+
+.btn-blue:hover {
+  background: #1e40af;
+}
+
+.btn-red {
+  background:#035974;
+}
+
+.btn-red:hover {
+  background: #035974;
+}

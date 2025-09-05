@@ -1,0 +1,271 @@
+/* ===== Base Layout ===== */
+.dashboard-container {
+  display: flex;
+  min-height: 100vh;
+  /* width: 100%; */
+  background: linear-gradient(135deg, #f8fafc, #eef2f7);
+  color: #333;
+  margin: 0 auto;
+  padding: 0 2rem;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+.dashboard-main {
+  flex: 1;
+  padding: 2rem;
+  width: 100%;
+  margin-left: 50px;
+  overflow-y: auto;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE 10+ */
+}
+.dashboard-main::-webkit-scrollbar {
+  display: none; /* Chrome/Safari */
+}
+
+/* ===== Header ===== */
+.dashboard-header {
+  text-align: center;
+  padding-bottom: 1rem;
+  animation: slideDown 0.6s ease-in-out;
+  margin: 0px;
+}
+
+.dashboard-title {
+  font-size: 2.2rem;
+  font-weight: bold;
+  color: rgb(0, 98, 128);
+}
+
+.dashboard-subtitle {
+  font-size: 1rem;
+  color: #555;
+}
+
+/* ===== Steps Grid ===== */
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.step-card {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: 200px;
+}
+.step-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+}
+
+.step-number {
+  color: #016179;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.step-title {
+  font-size: 1.2rem;
+  margin: 0.5rem 0;
+  color: #2e6b88;
+  font-weight: bold;
+}
+
+.step-text-area{
+  width: 100%;
+  border: 1px solid rgb(230, 227, 227);
+  border-radius: 10px;
+  padding: 10px;
+  height: 100px;
+}
+
+.step-text-area:focus{
+   border: 1px solid rgb(230, 227, 227);
+}
+
+.step-desc {
+  color: #555;
+  font-size: 0.9rem;
+}
+
+/* ===== Custom File Input ===== */
+input[type="file"] {
+  display: none;
+}
+
+.file-label {
+  display: block;
+  padding: 14px;
+  border: 2px dashed #4a90e2;
+  border-radius: 8px;
+  background-color: #f9fbff;
+  font-size: 14px;
+  color: #4a4a4a;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+.file-label::before {
+  content: "📄";
+  font-size: 1.5rem;
+  display: block;
+  margin-bottom: 5px;
+}
+.file-label:hover {
+  background-color: #eaf3ff;
+  border-color: #2d78d4;
+}
+.file-label.selected {
+  background-color: #d6ebff;
+  border-color: #2d78d4;
+  color: #333;
+  font-weight: bold;
+}
+
+/* ===== Compare Button ===== */
+.compare-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.compare-btn {
+  background: #016179;
+  padding: 0.7rem 1.6rem;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+.compare-btn:hover {
+  background: #024e5d;
+  transform: scale(1.05);
+}
+
+/* ===== Recommended Jobs ===== */
+.recommended-section {
+  margin-top: 3rem;
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  animation: fadeUp 0.6s ease-in-out;
+}
+
+/* ===== Learn Section ===== */
+.learn-section {
+  margin-top: 3rem;
+}
+
+.learn-title {
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: #016179;
+}
+
+/* ===== Video Cards ===== */
+.video-card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+.video-card:hover {
+  transform: translateY(-4px);
+}
+
+.video-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.video-info {
+  padding: 1rem;
+}
+.video-info h3 {
+  font-size: 1rem;
+  font-weight: bold;
+}
+.video-info p {
+  font-size: 0.85rem;
+  color: #555;
+}
+.video-info button {
+  margin-top: 0.5rem;
+  background: #016179;
+  padding: 0.4rem 1rem;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+.video-info button:hover {
+  background: rgb(0, 98, 128);
+}
+
+/* ===== Video Modal ===== */
+.video-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 50;
+}
+.video-overlay {
+  position: absolute;
+  inset: 0;
+}
+.video-content {
+  position: relative;
+  background: black;
+  padding: 1rem;
+  border-radius: 12px;
+  max-width: 800px;
+  width: 90%;
+}
+.close-btn {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: #ef4444;
+  border: none;
+  padding: 0.4rem 1rem;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+.close-btn:hover {
+  background: #dc2626;
+}
+video {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+/* ===== Animations ===== */
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+@keyframes slideDown {
+  from {transform: translateY(-20px); opacity: 0;}
+  to {transform: translateY(0); opacity: 1;}
+}
+@keyframes fadeUp {
+  from {transform: translateY(20px); opacity: 0;}
+  to {transform: translateY(0); opacity: 1;}
+}

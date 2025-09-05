@@ -1,0 +1,227 @@
+/* =========================
+   Container
+========================= */
+.compare-container {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  max-width: 1100px;
+  margin: auto;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* =========================
+   Header
+========================= */
+.compare-header {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.compare-header h2 {
+  font-size: 1.6rem;
+  color: #000000;
+  margin-bottom: 5px;
+}
+
+.compare-header p {
+  color: #555;
+  font-size: 0.95rem;
+}
+
+/* =========================
+   Overview
+========================= */
+.compare-overview {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #e2e6e6;
+  padding: 15px 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+.company{
+    margin-right:80px
+}
+.resume{
+    margin-right:280px
+}
+.company,
+.resume {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  width: 50px;
+  height: 50px;
+  background: #5c6bc0;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.resume-icon {
+  font-size: 1.5rem;
+}
+
+/* =========================
+   Rows Common
+========================= */
+.row-one,
+.row-two,
+.row-three,
+.row-four,
+.row-five,
+.row-six {
+  display: flex;
+  align-items: center;
+  padding: 15px 20px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  min-height: 70px;
+  gap: 15px;
+  background: #d2f2f3; /* biscuit default */
+}
+
+.row-one,
+.row-two,
+.row-three {
+  background: #d2f2f3; /* green rows */
+}
+
+.label,
+.label-one,
+.label-two {
+  font-weight: 600;
+  min-width: 220px;
+  color: #070707;
+}
+
+.label.warning {
+  color: #f18f06;
+}
+
+.label-content-one,
+.label-content-two,
+.label-content-three,
+.label-content-four,
+.label-content-five,
+.label-content-six,
+.label-content-last {
+  flex: 1;
+  color: #000000;
+}
+
+/* =========================
+   Tags
+========================= */
+.tags,
+.tags-two {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag {
+  padding: 5px 12px;
+  border-radius: 20px;
+  background: #ffffff;
+  font-size: 0.85rem;
+}
+
+.tag.match {
+  background: #85f0c3;
+  color: #070707;
+}
+
+/* =========================
+   Score Circle
+========================= */
+.compare-score {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.score-circle {
+  width: 80px;
+  height: 80px;
+  background: #f5deb3;
+  color: #333;
+  font-weight: bold;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  margin: 0 auto 8px;
+}
+
+/* =========================
+   Button
+========================= */
+.improve-btn {
+  display: block;
+  background: #a5e4b5;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 20px auto 0;
+  cursor: pointer;
+}
+
+.improve-btn:hover {
+  background: #bde5c6;
+}
+/* Position the score at the top right of container */
+.compare-score {
+  position: absolute;
+  top: 0px;
+  right: 250px;
+  bottom: 10px;
+}
+
+/* Flowchart style box */
+.score-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #fffffe;
+  border: 2px solid #d4edda;
+  border-radius: 8px;
+  padding: 10px 15px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+/* Top step label */
+.score-step {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #555;
+  margin-bottom: 5px;
+}
+
+/* Middle value */
+.score-value {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #333;
+  background: #d4edda;
+  padding: 8px 14px;
+  border-radius: 6px;
+  margin-bottom: 5px;
+}
+
+/* Bottom status */
+.score-status {
+  font-size: 0.85rem;
+  color: #666;
+}

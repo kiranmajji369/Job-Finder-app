@@ -1,0 +1,164 @@
+/* Container layout */
+.interview-container {
+  display: flex;
+  min-height: 100vh;
+  background-color: #fcfcfc;
+  color: rgb(0, 0, 0);
+  font-family: 'Inter', sans-serif;
+}
+
+/* Sidebar */
+.preferences-panel {
+  width: 16rem;
+  background-color: white;
+  color: black;
+  padding: 1.5rem;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.panel-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  /* color:#047857 ; */
+}
+
+.panel-item {
+  margin-bottom: 0.5rem;
+  line-height: 1.4;
+  /* color: #047857; */
+}
+
+/* Main content */
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 3rem 2rem;
+}
+
+.session-title {
+  font-size: 2.25rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.loading-text {
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.bot-animation {
+  width: 16rem;
+  height: 16rem;
+}
+
+.question-text {
+  font-size: 1.25rem;
+  margin-top: 1.5rem;
+  text-align: center;
+  color: #045677; /* blue-300 */
+  font-weight: 500;
+  max-width: 48rem;
+}
+
+/* Controls */
+.control-buttons {
+  margin-top: 1.5rem;
+  display: flex;
+  gap: 0.75rem;
+}
+
+.btn {
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  color: white;
+  border: none;
+  font-weight: 500;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+  transition: background 0.2s ease;
+}
+
+.btn:disabled {
+  opacity: 0.9;
+  cursor:pointer;
+}
+
+.btn-record {
+  background-color: #045f75;
+  color: white;
+}
+
+.btn-record:hover {
+  background-color: #047857;
+}
+
+.btn-stop {
+  background-color: #dc2626;
+}
+
+.btn-stop:hover {
+  background-color: #b91c1c;
+}
+
+.btn-analyze {
+  background-color: #9333ea;
+}
+
+.btn-analyze:hover {
+  background-color: #7e22ce;
+}
+
+.btn-next {
+  background-color: #2563eb;
+}
+
+.btn-next:hover {
+  background-color: #1d4ed8;
+}
+
+/* Waveform animation */
+.waveform {
+  margin-top: 1rem;
+  width: 10rem;
+}
+
+/* Transcript & feedback boxes */
+.transcript-box,
+.feedback-box {
+  margin-top: 1.5rem;
+  width: 100%;
+  max-width: 48rem;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.transcript-box {
+  background-color: #1f2937; /* gray-800 */
+}
+
+.feedback-box {
+  background-color: #111827; /* gray-900 */
+}
+
+.box-title {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.transcript-text,
+.feedback-text {
+  color: #e5e7eb; /* gray-200/300 */
+  white-space: pre-wrap;
+}
+
+.feedback-text {
+  font-size: 0.875rem;
+}
